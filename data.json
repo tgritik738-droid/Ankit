@@ -1,0 +1,12 @@
+{
+  "9876543210": {
+    "name": "Ravi Kumar",
+    "father": "Mohan Kumar",
+    "address": "Lucknow"
+  },
+  "9123456780": {
+    "name": "Amit Sharma",
+    "father": "Suresh Sharma",
+    "address": "Delhi"
+  }
+}
